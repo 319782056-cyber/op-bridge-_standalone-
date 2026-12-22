@@ -273,7 +273,7 @@ const selectFromTable = useCallback((id) => { setSelected(id ? `bar:${id}` : nul
       <header className='flex h-14 shrink-0 items-center gap-2 border-b border-border bg-white px-4'>
         <div className='flex items-center gap-2'>
           <BarChart3 className='h-5 w-5 text-primary' />
-          <span className='hidden text-base font-semibold sm:inline'>OP 桥图</span>
+          <span className='hidden text-base font-semibold sm:inline'>桥图绘制看板</span>
           <span className='hidden text-sm text-muted-foreground sm:inline'>本地独立版</span>
         </div>
         <div className='mx-2 hidden h-5 w-px bg-border sm:block' />
