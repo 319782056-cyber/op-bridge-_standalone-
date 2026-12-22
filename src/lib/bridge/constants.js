@@ -1,4 +1,4 @@
-// OP 桥图：常量、默认配置、与 Python 脚本 / Excel 模板对应的参数表
+// 桥图：常量、默认配置、与 Python 脚本 / Excel 模板对应的参数表
 
 export const BAR_TYPES = ["起始量", "增减项", "节点", "框外项"];
 export const SUMMARY_MODES = ["最后节点", "全部增减", "框内项目", "不显示"];
@@ -8,7 +8,7 @@ export const PT = 100 / 72;
 export const INCH = 100;
 
 export const DEFAULT_CONFIG = {
-  title: "OP桥图—示例",
+  title: "桥图—示例",
   unit: "元",
   decimals: 3,
   prefix: "单均",
