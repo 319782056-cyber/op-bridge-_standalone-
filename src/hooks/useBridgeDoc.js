@@ -29,7 +29,7 @@ const load = () => {
     const stored = JSON.parse(raw);
     if (!validateStoredDoc(stored)) return null;
     return {
-      config: { ...DEFAULT_CONFIG, ...stored.config },
+      config: { ...DEFAULT_CONFIG, ...stored.config, title: stored.config.title === 'OP桥图—示例' ? '桥图—示例' : stored.config.title },
       style: { ...DEFAULT_STYLE, ...stored.style },
       rows: stored.rows,
       ov: { off: {}, txt: {}, color: {}, ...stored.ov },
